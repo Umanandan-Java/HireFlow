@@ -1,0 +1,48 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache/build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Runtime data and generated outputs
+*.db
+*.sqlite
+*.sqlite3
+generated/
+graphify-out/
+tmp_*.log
+tmp_*.pdf
+tmp_*.docx
+*.pid
+*.out.log
+*.err.log
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Node/frontend
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+whatsapp-service/auth_info/
+
+# Local tooling / editor metadata
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OS / misc
+*.swp
+*.swo
